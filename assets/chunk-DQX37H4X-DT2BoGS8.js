@@ -1,0 +1,1 @@
+import{al as t,u as c,r}from"./index-Crhtnjpz.js";function l(){const e=t(),a=c().refreshAccount;return r.useCallback(async()=>{await Promise.all([a?.(),...e?["account-wallets","connections"].map(s=>e.client.invalidateQueries({queryKey:e.key(s)})):[]])},[e,a])}export{l as u};
