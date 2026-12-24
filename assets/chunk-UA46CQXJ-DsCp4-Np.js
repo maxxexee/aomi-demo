@@ -1,0 +1,1 @@
+import{j as e,E as a,p as r}from"./index-Cx54ssJd.js";var n="size-3 shrink-0";function t({family:s}){return e.jsxs("span",{className:"inline-flex items-center gap-1.5",children:[s!=="svm"?e.jsx(a,{className:n}):null,s!=="evm"?e.jsx(r,{className:n}):null,s==="both"?"EVM + SVM":s==="evm"?"EVM":"SVM"]})}export{t as F};
